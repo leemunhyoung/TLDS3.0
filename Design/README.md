@@ -20,7 +20,7 @@ ChatGPT·Claude 등 어떤 AI를 사용해도 같은 디자인 기준을 적용�
 2. [현재 Figma 링크와 서체 기준](docs/design-system.md#현재-figma-위치)을 확인합니다. [디자인 시스템 기준](docs/design-system.md)의 필요한 입력란을 채웁니다.
 작업 전에 [컬러 기준과 변경 확인](docs/colors.md)을 읽고, 실제 Figma 변수의 변경 여부를 대조합니다.
 
-3. [컴포넌트 목차](docs/components.md)로 작업 대상을 찾습니다.
+3. [컴포넌트 목차](docs/components.md)로 작업 대상을 찾습니다. 로그인·회원가입의 여백과 항목 간격은 [간격 가이드](docs/spacing.md)를 확인합니다.
 4. 아래 작업 절차를 선택하고 [작업 요청 양식](tasks/TEMPLATE.md)을 복사해 작성합니다.
 5. [공통 검수표](docs/quality-checklist.md)를 통과한 범위를 확인하고 완료·미완료·임시 적용을 작업 기록에 남깁니다.
 

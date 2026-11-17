@@ -28,3 +28,16 @@
 
 - 반영 상태: 완료. 사용자 화면설계서 대조 및 승인: 검토 전.
 - [결과 페이지](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5029-45347)
+
+## 문구 통일 — 2026-11-16
+사용자 요청으로 로그인/회원가입 페이지5029:45347의 휴대전화번호 표현20개를 휴대폰 번호로 변경했습니다. 탭·placeholder·안내문에 포함된 표현을 함께 변경했으며 기존 표현 잔여0건을 재조회했습니다.
+
+
+## 2026-11-17 · Input Placeholder와 실제 입력값 구분
+
+- 요청: 기본 입력 안내는 muted-foreground, 홍길동·입력된 인증번호 등 실제 값은 foreground로 적용합니다.
+- 원본 확인: Components > Input(1928:3990)의48개 상태 중 Placeholder24개는 muted-foreground(VariableID:402:601), Active24개는 foreground(VariableID:374:416)로 이미 연결되어 있어 원본은 변경하지 않았습니다. State=Default와 Text=Placeholder/Active는 별개 속성입니다.
+- 화면 반영: 로그인/회원가입에서 입력 안내가 Text=Active로 배치된42개 인스턴스를 기존 Text=Placeholder 상태로 전환했습니다. 색상을 직접 덮어쓰지 않고 원본 컴포넌트 연결을 유지했습니다. 문구·입력창 크기는 전환 전후 동일한지 확인했습니다.
+- 검증: 현재 화면 입력75개에서 Placeholder44개는 muted-foreground, 실제 값31개는 foreground이며 불일치0개입니다. 아이디 찾기2(5032:990) 캡처에서 홍길동·전화번호의 진한 입력값과 연한 인증번호 안내문이 함께 표시되는 것을 확인했습니다.
+- 대상 링크: https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-990
+- 범위: 로그인/회원가입의 현재 표시된 Input 인스턴스와 Components Input원본 확인입니다. 숨겨진 초안과 다른 페이지 일괄 검수, 실제 앱 검증은 수행하지 않았습니다. 사용자 일시중지 후 명시적 재개 요청에 따라 검증을 완료했습니다.

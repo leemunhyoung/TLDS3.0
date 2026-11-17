@@ -134,3 +134,9 @@
 - Text-11 및 Text-xs~9xl의 행간은11·12·14·16px150%,18px 이상130%, 자간0px입니다. 로그인/회원가입의 표시 텍스트1072개를 이 스타일에 연결했습니다. [타이포 적용 기록](../tasks/2026-11-11-text-style-connection.md).
 - Legacy GNB Text Link 및 버튼·GNB 비교용 검토 프레임3개를 삭제했습니다. [정리 기록](../tasks/2026-11-11-legacy-gnb-cleanup.md).
 - 수집한 소셜 로그인 공식 아이콘과 출처·해시는 [자료 안내](../assets/social-login/README.md)에서 확인할 수 있습니다.
+
+## Card·Banner 분리 — 2026-11-16
+
+사용자 요청으로 Card의 배너 유형을 [Banner](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5376-26522)로 분리하고 Components B 영역의 Badge 앞에 배치했습니다. 제휴카드 안내는 Banner with Actions, 포인트·라운지 위치는 Info Banner의 내용 교체 속성을 사용합니다. [Card](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5140-641)는 Thumbnail 한 유형과 Product Content를 제공합니다. 이전 Card4유형 기록 이후의 현행 구성입니다.
+
+메인 제휴카드5140:642·포인트5140:956·라운지 위치5140:1004 및 검토 인스턴스4개를 Banner에 연결했고 매칭표05·08·10도 갱신했습니다. 배너7개와 썸네일8개의 연결·폭/높이·문구 보존을 확인했습니다. [변경·검수 기록](../tasks/2026-11-16-card-banner-split.md).

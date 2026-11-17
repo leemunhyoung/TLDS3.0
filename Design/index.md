@@ -19,6 +19,7 @@
 | --- | --- |
 | 실제 Figma 위치·서체·변수·작업 환경 | [디자인 시스템](docs/design-system.md) |
 | 컬러 값·별칭·Light/Dark·변경 확인 | [컬러 기준](docs/colors.md) |
+| 로그인·회원가입의 여백·입력·단락 간격 | [간격 가이드](docs/spacing.md) |
 | 컴포넌트 원본·상태·사용 현황 | [컴포넌트 목차](docs/components.md) |
 | 메인 적용 근거·남은 작업 | [메인 매칭 기록](docs/main-mapping.md) |
 | 메인 타이포 관찰·변경 기록 | [메인 타이포](docs/main-typography.md) |
