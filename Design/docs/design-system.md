@@ -48,6 +48,8 @@
 
 ## 현재 서체 기준
 
+제품 화면의 로컬 텍스트 스타일은 [Typography 가이드](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5914-2)에 맞춰 적용합니다. Heading 18–24px는 행간 130%, 본문 Large 16px, Medium 14px, Small 12px, XS 11px는 행간 150%를 적용합니다. 메인 배너와 오퍼월 제작물은 공용 UI 스타일 집계에서 제외합니다.
+
 - 제품 서체: Pretendard. 2026-11-03 사용자가 Figma 계정에 굵기 파일을 업로드했고 AI 연결 환경에서 9개 굵기 인식을 확인했다. 세션별 실제 로드는 다시 확인한다.
 - 기존 `family/sans`, `family/mono`, `family/sans-serif`, `family/monospace` 값은 Pretendard로 통일했다. 변수 이름·구조는 유지한다. mono 계열도 제품의 통일 서체를 사용하므로 고정폭 특성은 유지되지 않는다.
 - Weight: 기존 `weight/normal` 400, `weight/medium` 500, `weight/semibold` 600, `weight/bold` 700 등을 사용한다. 실제 변수 값과 적용 굵기를 확인한다.
@@ -63,10 +65,9 @@
 
 2026-11-04 등록된 [Main Page / #비로그인](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5050-3170)을 관찰 기준으로 삼는다. [메인시안 → Shadcn 매칭표](main-mapping.md)에 적용 근거·공유 영향·미확정 항목을 기록한다. 현재는 기본 버튼 4개와 Light primary 색상의 부분 반영 단계이며 전체 컴포넌트·서브페이지 확정본이 아니다.
 
-## 컬러 기준 — 2026-11-05
+## 컬러와 컴포넌트의 현행 기준
 
-현재 [컬러 기준 v1 및 변경 확인 절차](colors.md)를 적용한다. [Figma 팔레트](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5075-39)에 Brand Color·Gray·System·System-bg·Primary를 구성했다. Brand Color 1·CTA는 제외했다. 작업 전마다 실제 변수 HEX·모드·별칭 변경 여부를 확인한다. 이 날짜 이전 문서의 색상 참조보다 최신 승인 컬러 기준을 우선한다.
-
+[컬러 기준](colors.md)은 Indigo·Neutral과 네 상태 팔레트의 HEX 및 의미 변수 연결을 정리합니다. 작업 전에 실제 Figma 값과 모드를 확인합니다. 버튼·입력 규격은 [현행 컴포넌트 기준](components.md)을, 서체 선택은 [Typography 페이지](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5914-2)를 따릅니다. 고객 제출용 가이드는 [Design Guide : Draft](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5003-3)에 있습니다.
 
 ## 지원 언어와 기본 읽기 방향 — 2026-11-05 확정
 
@@ -102,3 +103,17 @@
 - 기존 16개 원본의 ID를 유지하고 Size=Default를 지정했으며 Large 16개를 추가했다. 상태 4개(Default·Focus/Active·Destructive·Disabled), 텍스트 2개(Placeholder·Active), 라운드 2개 조합을 유지한다.
 - 기존 화면은 Default 32px를 유지한다. Large는 해당 화면의 승인된 레이아웃 기준에 따라 선택하며, 버튼과 나란히 배치할 때 높이를 맞춘다.
 - 기존 색상·서체·라운드·아이콘 및 부가 요소 속성을 유지한다. Input Group의 사이즈 확장과 프론트엔드 구현 완료를 의미하지 않는다.
+
+## 프로모션 작업 위치 — 2026-11-17
+
+| 구분 | 위치 | 범위 |
+| --- | --- | --- |
+| 읽기 전용 원본 | [프로모션 화면설계서](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5334-41798) | 원문·운영유형·정책 기준 |
+| 읽기 전용 참고 | [로그인/회원가입](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5029-45347) | 사용자 지정 스타일·간격 참고 |
+| 디자인 결과 | [프로모션](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5432-40375) | PC1920px·모바일375px·기본44개와 상태52개 |
+
+최종 승인·운영 이미지 적용·실제 동작 검증과 구분합니다. 상세 대응표와 원문 차이는 [작업 기록](../tasks/2026-11-17-promotion-design.md)을 따릅니다.
+
+### 프로모션 후속 범위 변경 — 2026-11-17
+
+사용자 요청으로 프로모션 결과의 PC48개를 삭제했습니다. 현행은 모바일375px48개 프레임이며 섹션의 흰 배경도 제거했습니다. PC 화면설계서·공용 컴포넌트는 보존했습니다. 위 PC·모바일 구성은 최초 작업 당시 이력으로 구분하며 [후속 기록](../tasks/2026-11-17-promotion-design.md)을 확인합니다.

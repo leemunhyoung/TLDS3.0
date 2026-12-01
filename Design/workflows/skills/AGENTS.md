@@ -2,6 +2,31 @@
 
 [업무 시작점](../AGENTS.md)에서 이번 요청의 경로를 선택합니다. 기존 디자인 규칙과 원본·검수표가 기준입니다. 스킬은 필요한 작업 방법을 보완합니다.
 
+## TLDS3.0 팀 공용 스킬
+
+화면을 제작하거나 기존 기준 시안을 참고해 여백을 적용할 때 `$tlds-screen-spacing`을 사용합니다. Codex에서 TLDS3.0 저장소를 열어 호출할 수 있습니다. [팀 공용 Skill 원본](../../../.agents/skills/tlds-screen-spacing/SKILL.md)
+
+| 작업 | 팀 공용 스킬 | 적용 범위 |
+| --- | --- | --- |
+| 기존 TLDS 원본 매칭 | [`$tlds-component-matching`](../../../.agents/skills/tlds-component-matching/SKILL.md) | 화면을 기존 TLDS 원본에 연결하거나 대응이 불명확한 항목을 검토할 때 |
+| 배리언트·토큰 검수 | [`$tlds-component-variant-audit`](../../../.agents/skills/tlds-component-variant-audit/SKILL.md) | 배리언트 정리, 변수 변경, 중첩 참조·인스턴스 설정의 영향을 확인할 때 |
+| 컬러·서체 대조 | [`$tlds-color-typography-audit`](../../../.agents/skills/tlds-color-typography-audit/SKILL.md) | HEX, 팔레트, Typography 목록과 실제 사용을 비교할 때 |
+
+## Figma 작업에 사용할 수 있는 스킬
+
+아래 스킬은 Codex의 Figma 플러그인 20.0.0이 제공하며 현재 작업 환경에서 확인했습니다. 다른 디자이너의 환경에서는 Figma 플러그인 연결과 스킬 목록을 확인합니다. [원본과 배포 위치](https://github.com/openai/plugins/tree/main/plugins/figma/skills)를 참고합니다.
+
+| 작업 | Codex에서 요청할 스킬 | 사용 조건 |
+| --- | --- | --- |
+| Figma 레이어·변수 확인 및 수정 | `$figma-use` | 대상 파일·노드와 수정 범위를 지정합니다. |
+| 화면설계서를 바탕으로 Figma 화면 제작 | `$figma-generate-design` | 기준 시안과 결과 페이지를 지정하고 기존 TLDS 컴포넌트·변수를 재사용합니다. |
+| 컴포넌트·상태·변수 구조 추가 또는 보정 | `$figma-generate-library` | 영향을 받는 원본과 사용 인스턴스를 확인합니다. |
+| Figma 시안을 프런트 코드로 구현 | `$figma-design-to-code` | 실제 개발 저장소와 구현 요청이 있을 때 사용합니다. |
+
+디자인 기준과 작업 순서는 기존 TLDS 문서를 따릅니다. 예를 들어 판매채널처럼 화면 제작을 요청받으면 [서브페이지 제작](../02-subpage-design.md)을 따라 설계서와 작업 범위를 확인하고, Figma 편집에 필요한 스킬을 함께 사용합니다.
+
+## 별도로 도입을 검토할 후보
+
 | 필요한 작업 | 참고 가이드에 제시된 원본 후보 | 사용 조건 |
 | --- | --- | --- |
 | 모호한 요구·판단 정리 | grill-with-docs | 실제 질문이 있을 때 원본과 하위 지침을 확인합니다. |

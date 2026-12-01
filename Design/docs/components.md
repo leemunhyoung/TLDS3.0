@@ -1,5 +1,20 @@
 # 컴포넌트 목차
 
+## 현행 버튼과 입력 규격 · 2026-12-01
+
+| Size | 높이 | Button과 Button Group 텍스트 |
+| --- | --- | --- |
+| XS | 32px | Pretendard 14px / Medium |
+| Small | 36px | Pretendard 14px / Medium |
+| Default | 40px | Pretendard 16px / Medium |
+| Large | 48px | Pretendard 16px / Bold |
+
+- Button, Button Group과 Icon Button의 바깥 모서리는 `radius-sm` 4px입니다. Button Group 연결부는 `radius-none` 0px입니다. 버튼 계열의 `Rounded` 배리언트는 정리했습니다.
+- Input과 Input Group의 `Default` 배리언트는 `radius-sm` 4px입니다. 기존 `Rounded` 입력 배리언트는 별도 상태로 남아 있습니다.
+- Tabs의 선택·미선택 높이는 40px입니다. 간편비밀번호는 Input OTP 기반 [PIN Slot](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=6229-12518)으로 빈 칸, 포커스, 마스킹된 입력, 오류 상태를 표시합니다.
+- 현행 가이드는 [Components](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=2429-55)에서 확인합니다. 이 문서의 날짜별 기록은 당시 적용 규격입니다.
+
+
 기준일: 2026-11-06. [Shadcn 컴포넌트 페이지](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=2429-55)에 기존 Shadcn 구역과 추가 서비스 컴포넌트을 알파벳순으로 기록했다. 링크는 각 컴포넌트의 원본과 예시가 모여 있는 프레임으로 연결된다. 개별 Variant를 별도 행으로 나열하지 않는다.
 
 사용 여부·수정 상태·비고는 현재 비워두고, 이후 실제 화면 작업과 메인시안에 맞춘 디자인 수정 과정에서 갱신한다. 빈칸은 미사용 또는 미수정 확정을 뜻하지 않는다. 속성·상태는 이번에 상세 검수하지 않았으므로 미확인으로 표시한다.
@@ -140,3 +155,7 @@
 사용자 요청으로 Card의 배너 유형을 [Banner](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5376-26522)로 분리하고 Components B 영역의 Badge 앞에 배치했습니다. 제휴카드 안내는 Banner with Actions, 포인트·라운지 위치는 Info Banner의 내용 교체 속성을 사용합니다. [Card](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5140-641)는 Thumbnail 한 유형과 Product Content를 제공합니다. 이전 Card4유형 기록 이후의 현행 구성입니다.
 
 메인 제휴카드5140:642·포인트5140:956·라운지 위치5140:1004 및 검토 인스턴스4개를 Banner에 연결했고 매칭표05·08·10도 갱신했습니다. 배너7개와 썸네일8개의 연결·폭/높이·문구 보존을 확인했습니다. [변경·검수 기록](../tasks/2026-11-16-card-banner-split.md).
+
+## 프로모션 재사용 조합 — 2026-11-17
+
+[프로모션 결과](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5432-40375)에 기존 Header·Breadcrumb·Tab·Button·Input·Badge·Card Thumbnail·Banner·DialogFooter를 사용했습니다. Components P영역의 [Promotion](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5446-12350)에 Event·Product·Customer Support·Provided Benefit 콘텐츠와 Roulette Wheel 조합을 추가했습니다. Card/Banner의 기존 내용 교체 속성과 Button 인스턴스를 유지하며, 상품 고지정보는 데이터가 없을 때 숨길 수 있습니다. 정가용 Text-sm/Regular · Strikethrough 스타일은 기존 폰트 변수와150% 행간에 취소선만 추가했습니다. [화면별 매칭·검수·예외](../tasks/2026-11-17-promotion-design.md)를 확인합니다.

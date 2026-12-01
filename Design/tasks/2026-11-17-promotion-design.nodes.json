@@ -1,0 +1,987 @@
+{
+  "sessionId": "a43c5e1c-315e-4e7e-b5fb-8d2020e723be",
+  "fileKey": "1Qe6U3JD2oHDmofvcKr4ho",
+  "sourcePage": "5334:41798",
+  "referencePage": "5029:45347",
+  "resultPage": "5432:40375",
+  "componentPanel": "5446:12350",
+  "templates": [
+    "5446:12351",
+    "5446:12359",
+    "5446:12401",
+    "5455:16154",
+    "5469:21287"
+  ],
+  "strikeStyleId": "S:07718486d2b4e52e52a0e3249966d51c586df812,",
+  "screens": [
+    {
+      "sourceId": "5432:33682",
+      "id": "5449:13044",
+      "name": "이벤트목록-진행중 · 모바일",
+      "pc": false,
+      "kind": 0,
+      "sectionId": "5447:2"
+    },
+    {
+      "sourceId": "5432:33876",
+      "id": "5450:743",
+      "name": "이벤트목록-종료 · 모바일",
+      "pc": false,
+      "kind": 1,
+      "sectionId": "5447:3"
+    },
+    {
+      "sourceId": "5432:33968",
+      "id": "5450:1048",
+      "name": "이벤트목록-빈화면 · 모바일",
+      "pc": false,
+      "kind": 2,
+      "sectionId": "5447:4"
+    },
+    {
+      "sourceId": "5432:34040",
+      "id": "5450:1275",
+      "name": "이벤트인증-완료 · 모바일",
+      "pc": false,
+      "kind": 3,
+      "sectionId": "5447:5"
+    },
+    {
+      "sourceId": "5432:34129",
+      "id": "5450:1490",
+      "name": "이벤트인증-고객등급 · 모바일",
+      "pc": false,
+      "kind": 4,
+      "sectionId": "5447:6"
+    },
+    {
+      "sourceId": "5432:34220",
+      "id": "5450:1774",
+      "name": "이벤트인증-인증코드 · 모바일",
+      "pc": false,
+      "kind": 5,
+      "sectionId": "5447:7"
+    },
+    {
+      "sourceId": "5432:34307",
+      "id": "5450:2039",
+      "name": "이벤트인증-이메일 · 모바일",
+      "pc": false,
+      "kind": 6,
+      "sectionId": "5447:8"
+    },
+    {
+      "sourceId": "5432:34413",
+      "id": "5450:2328",
+      "name": "이벤트인증-BIN · 모바일",
+      "pc": false,
+      "kind": 7,
+      "sectionId": "5447:9"
+    },
+    {
+      "sourceId": "5432:34525",
+      "id": "5450:2582",
+      "name": "룰렛-당첨알럿 · 모바일",
+      "pc": false,
+      "kind": 8,
+      "sectionId": "5447:10"
+    },
+    {
+      "sourceId": "5432:34594",
+      "id": "5450:2761",
+      "name": "룰렛-꽝알럿 · 모바일",
+      "pc": false,
+      "kind": 9,
+      "sectionId": "5447:11"
+    },
+    {
+      "sourceId": "5432:34661",
+      "id": "5450:2940",
+      "name": "혜택지급-알럿 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5447:12"
+    },
+    {
+      "sourceId": "5432:34780",
+      "id": "5451:2179",
+      "name": "이벤트상세-판매형 · 모바일",
+      "pc": false,
+      "kind": 11,
+      "sectionId": "5447:13"
+    },
+    {
+      "sourceId": "5432:34912",
+      "id": "5451:2481",
+      "name": "이벤트상세-제공형 · 모바일",
+      "pc": false,
+      "kind": 12,
+      "sectionId": "5447:14"
+    },
+    {
+      "sourceId": "5432:35005",
+      "id": "5451:2697",
+      "name": "이벤트상세-기타형 · 모바일",
+      "pc": false,
+      "kind": 13,
+      "sectionId": "5447:15"
+    },
+    {
+      "sourceId": "5432:35119",
+      "id": "5451:2973",
+      "name": "이벤트상세-결합형 · 모바일",
+      "pc": false,
+      "kind": 14,
+      "sectionId": "5447:16"
+    },
+    {
+      "sourceId": "5432:35258",
+      "id": "5451:3239",
+      "name": "할인쿠폰지급-알럿 · 모바일",
+      "pc": false,
+      "kind": 15,
+      "sectionId": "5447:17"
+    },
+    {
+      "sourceId": "5432:35337",
+      "id": "5451:3428",
+      "name": "이벤트상세-공통푸터 · 모바일",
+      "pc": false,
+      "kind": 16,
+      "sectionId": "5447:18"
+    },
+    {
+      "sourceId": "5432:35658",
+      "id": "5451:3636",
+      "name": "이벤트상세-당첨자결과 · 모바일",
+      "pc": false,
+      "kind": 17,
+      "sectionId": "5447:19"
+    },
+    {
+      "sourceId": "5432:35715",
+      "id": "5451:3817",
+      "name": "당첨자발표-상세 · 모바일",
+      "pc": false,
+      "kind": 18,
+      "sectionId": "5447:20"
+    },
+    {
+      "sourceId": "5432:36061",
+      "id": "5451:4119",
+      "name": "이벤트상세-룰렛 · 모바일",
+      "pc": false,
+      "kind": 19,
+      "sectionId": "5447:21"
+    },
+    {
+      "sourceId": "5432:36194",
+      "id": "5451:4395",
+      "name": "이벤트상세-친구초대 · 모바일",
+      "pc": false,
+      "kind": 20,
+      "sectionId": "5447:22"
+    },
+    {
+      "sourceId": "5432:36405",
+      "id": "5451:4976",
+      "name": "이벤트상세-출석체크 · 모바일",
+      "pc": false,
+      "kind": 21,
+      "sectionId": "5447:23"
+    },
+    {
+      "sourceId": "5432:33968",
+      "id": "5457:4139",
+      "name": "이벤트목록-탭미노출 · 모바일",
+      "pc": false,
+      "kind": 2,
+      "sectionId": "5457:4033",
+      "state": "noTabs"
+    },
+    {
+      "sourceId": "5432:34220",
+      "id": "5457:4408",
+      "name": "이벤트인증-인증코드-종료 · 모바일",
+      "pc": false,
+      "kind": 5,
+      "sectionId": "5457:4183",
+      "state": "auth"
+    },
+    {
+      "sourceId": "5432:34307",
+      "id": "5457:4741",
+      "name": "이벤트인증-이메일-종료 · 모바일",
+      "pc": false,
+      "kind": 6,
+      "sectionId": "5457:4498",
+      "state": "auth"
+    },
+    {
+      "sourceId": "5432:34413",
+      "id": "5457:5097",
+      "name": "이벤트인증-BIN-종료 · 모바일",
+      "pc": false,
+      "kind": 7,
+      "sectionId": "5457:4861",
+      "state": "auth"
+    },
+    {
+      "sourceId": "5432:34780",
+      "id": "5457:5381",
+      "name": "이벤트상세-판매형-종료 · 모바일",
+      "pc": false,
+      "kind": 11,
+      "sectionId": "5457:5218",
+      "state": "sale"
+    },
+    {
+      "sourceId": "5432:34912",
+      "id": "5457:5627",
+      "name": "이벤트상세-제공형-받기완료 · 모바일",
+      "pc": false,
+      "kind": 12,
+      "sectionId": "5457:5477",
+      "state": "give"
+    },
+    {
+      "sourceId": "5432:35119",
+      "id": "5457:5898",
+      "name": "이벤트상세-결합형-종료 · 모바일",
+      "pc": false,
+      "kind": 14,
+      "sectionId": "5457:5710",
+      "state": "combined"
+    },
+    {
+      "sourceId": "5432:36061",
+      "id": "5457:6170",
+      "name": "이벤트상세-룰렛-참여완료 · 모바일",
+      "pc": false,
+      "kind": 19,
+      "sectionId": "5457:6019",
+      "state": "roulette",
+      "status": "참여 완료"
+    },
+    {
+      "sourceId": "5432:36061",
+      "id": "5457:6388",
+      "name": "이벤트상세-룰렛-종료 · 모바일",
+      "pc": false,
+      "kind": 19,
+      "sectionId": "5457:6245",
+      "state": "roulette",
+      "status": "종료"
+    },
+    {
+      "sourceId": "5432:36194",
+      "id": "5457:6705",
+      "name": "이벤트상세-친구초대-종료 · 모바일",
+      "pc": false,
+      "kind": 20,
+      "sectionId": "5457:6463",
+      "state": "invite"
+    },
+    {
+      "sourceId": "5432:36405",
+      "id": "5457:7155",
+      "name": "이벤트상세-출석체크-오늘완료 · 모바일",
+      "pc": false,
+      "kind": 21,
+      "sectionId": "5457:6827",
+      "state": "attendance",
+      "status": "출석 완료"
+    },
+    {
+      "sourceId": "5432:36405",
+      "id": "5457:7743",
+      "name": "이벤트상세-출석체크-목표달성 · 모바일",
+      "pc": false,
+      "kind": 21,
+      "sectionId": "5457:7415",
+      "state": "attendance",
+      "status": "참여 완료"
+    },
+    {
+      "sourceId": "5432:36405",
+      "id": "5457:8331",
+      "name": "이벤트상세-출석체크-종료 · 모바일",
+      "pc": false,
+      "kind": 21,
+      "sectionId": "5457:8003",
+      "state": "attendance",
+      "status": "종료"
+    },
+    {
+      "sourceId": "5432:34525",
+      "id": "5457:8702",
+      "name": "룰렛당첨-포인트 · 모바일",
+      "pc": false,
+      "kind": 8,
+      "sectionId": "5457:8591",
+      "state": "reward"
+    },
+    {
+      "sourceId": "5432:34525",
+      "id": "5457:8863",
+      "name": "룰렛당첨-쿠폰 · 모바일",
+      "pc": false,
+      "kind": 8,
+      "sectionId": "5457:8752",
+      "state": "reward"
+    },
+    {
+      "sourceId": "5432:34525",
+      "id": "5457:9024",
+      "name": "룰렛당첨-상품 · 모바일",
+      "pc": false,
+      "kind": 8,
+      "sectionId": "5457:8913",
+      "state": "reward"
+    },
+    {
+      "id": "5458:7732",
+      "name": "이벤트알럿-인증실패 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5458:7629",
+      "state": "error",
+      "message": "유효하지 않은 인증 정보입니다. 다시 입력해주세요.",
+      "sourceId": "5432:34014"
+    },
+    {
+      "id": "5458:7877",
+      "name": "이벤트알럿-이메일도메인 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5458:7774",
+      "state": "error",
+      "message": "인증이 가능한 이메일이 아닙니다. 이메일 주소를 확인해주세요.",
+      "sourceId": "5432:34014"
+    },
+    {
+      "id": "5458:8022",
+      "name": "이벤트알럿-참여불가 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5458:7919",
+      "state": "error",
+      "message": "참여할 수 없는 이벤트입니다",
+      "sourceId": "5432:35392"
+    },
+    {
+      "id": "5458:8167",
+      "name": "이벤트알럿-일시중단 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5458:8064",
+      "state": "error",
+      "message": "일시 중단된 이벤트입니다",
+      "sourceId": "5432:35392"
+    },
+    {
+      "id": "5458:8312",
+      "name": "이벤트알럿-종료 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5458:8209",
+      "state": "error",
+      "message": "종료된 이벤트입니다",
+      "sourceId": "5432:35392"
+    },
+    {
+      "id": "5458:8457",
+      "name": "친구초대알럿-참여기한 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5458:8354",
+      "state": "error",
+      "message": "신규 가입 후 기한 내 회원만 참여할 수 있는 이벤트입니다.",
+      "sourceId": "5432:36157"
+    },
+    {
+      "id": "5458:8602",
+      "name": "친구초대알럿-이미참여 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5458:8499",
+      "state": "error",
+      "message": "이미 참여한 이벤트입니다.",
+      "sourceId": "5432:36157"
+    },
+    {
+      "id": "5458:8747",
+      "name": "친구초대알럿-코드오류 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5458:8644",
+      "state": "error",
+      "message": "유효하지 않은 초대코드입니다. 다시 입력해주세요.",
+      "sourceId": "5432:36157"
+    },
+    {
+      "id": "5458:8892",
+      "name": "친구초대알럿-초대인원초과 · 모바일",
+      "pc": false,
+      "kind": 10,
+      "sectionId": "5458:8789",
+      "state": "error",
+      "message": "초대 가능 인원을 초과한 초대코드입니다.",
+      "sourceId": "5432:36157"
+    },
+    {
+      "id": "5458:8972",
+      "name": "친구초대-링크복사토스트 · 모바일",
+      "pc": false,
+      "kind": 20,
+      "sectionId": "5458:8934",
+      "state": "toast",
+      "sourceId": "5432:36194"
+    }
+  ],
+  "providedTemplate": "5469:21287",
+  "reviewFrame": "5470:21434",
+  "validation": {
+    "resultFrames": 48,
+    "pcFrames": 0,
+    "mobileFrames": 48,
+    "sectionsWithoutFill": 48,
+    "mobileSizeFillTextDrift": 0
+  },
+  "deletedScreens": [
+    {
+      "sourceId": "5432:33619",
+      "id": "5449:12577",
+      "name": "이벤트목록-진행중 · PC",
+      "pc": true,
+      "kind": 0,
+      "sectionId": "5447:2",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:33807",
+      "id": "5450:274",
+      "name": "이벤트목록-종료 · PC",
+      "pc": true,
+      "kind": 1,
+      "sectionId": "5447:3",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:33952",
+      "id": "5450:916",
+      "name": "이벤트목록-빈화면 · PC",
+      "pc": true,
+      "kind": 2,
+      "sectionId": "5447:4",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34019",
+      "id": "5450:1092",
+      "name": "이벤트인증-완료 · PC",
+      "pc": true,
+      "kind": 3,
+      "sectionId": "5447:5",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34108",
+      "id": "5450:1337",
+      "name": "이벤트인증-고객등급 · PC",
+      "pc": true,
+      "kind": 4,
+      "sectionId": "5447:6",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34199",
+      "id": "5450:1604",
+      "name": "이벤트인증-인증코드 · PC",
+      "pc": true,
+      "kind": 5,
+      "sectionId": "5447:7",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34282",
+      "id": "5450:1849",
+      "name": "이벤트인증-이메일 · PC",
+      "pc": true,
+      "kind": 6,
+      "sectionId": "5447:8",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34385",
+      "id": "5450:2134",
+      "name": "이벤트인증-BIN · PC",
+      "pc": true,
+      "kind": 7,
+      "sectionId": "5447:9",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34504",
+      "id": "5450:2431",
+      "name": "룰렛-당첨알럿 · PC",
+      "pc": true,
+      "kind": 8,
+      "sectionId": "5447:10",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34574",
+      "id": "5450:2628",
+      "name": "룰렛-꽝알럿 · PC",
+      "pc": true,
+      "kind": 9,
+      "sectionId": "5447:11",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34642",
+      "id": "5450:2807",
+      "name": "혜택지급-알럿 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5447:12",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34724",
+      "id": "5451:1886",
+      "name": "이벤트상세-판매형 · PC",
+      "pc": true,
+      "kind": 11,
+      "sectionId": "5447:13",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34884",
+      "id": "5451:2316",
+      "name": "이벤트상세-제공형 · PC",
+      "pc": true,
+      "kind": 12,
+      "sectionId": "5447:14",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34993",
+      "id": "5451:2554",
+      "name": "이벤트상세-기타형 · PC",
+      "pc": true,
+      "kind": 13,
+      "sectionId": "5447:15",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:35051",
+      "id": "5451:2752",
+      "name": "이벤트상세-결합형 · PC",
+      "pc": true,
+      "kind": 14,
+      "sectionId": "5447:16",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:35240",
+      "id": "5451:3102",
+      "name": "할인쿠폰지급-알럿 · PC",
+      "pc": true,
+      "kind": 15,
+      "sectionId": "5447:17",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:35317",
+      "id": "5451:3285",
+      "name": "이벤트상세-공통푸터 · PC",
+      "pc": true,
+      "kind": 16,
+      "sectionId": "5447:18",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:35645",
+      "id": "5451:3483",
+      "name": "이벤트상세-당첨자결과 · PC",
+      "pc": true,
+      "kind": 17,
+      "sectionId": "5447:19",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:35704",
+      "id": "5451:3701",
+      "name": "당첨자발표-상세 · PC",
+      "pc": true,
+      "kind": 18,
+      "sectionId": "5447:20",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:36043",
+      "id": "5451:3949",
+      "name": "이벤트상세-룰렛 · PC",
+      "pc": true,
+      "kind": 19,
+      "sectionId": "5447:21",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:36161",
+      "id": "5451:4197",
+      "name": "이벤트상세-친구초대 · PC",
+      "pc": true,
+      "kind": 20,
+      "sectionId": "5447:22",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:36312",
+      "id": "5451:4497",
+      "name": "이벤트상세-출석체크 · PC",
+      "pc": true,
+      "kind": 21,
+      "sectionId": "5447:23",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:33952",
+      "id": "5457:4034",
+      "name": "이벤트목록-탭미노출 · PC",
+      "pc": true,
+      "kind": 2,
+      "sectionId": "5457:4033",
+      "state": "noTabs",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34199",
+      "id": "5457:4184",
+      "name": "이벤트인증-인증코드-종료 · PC",
+      "pc": true,
+      "kind": 5,
+      "sectionId": "5457:4183",
+      "state": "auth",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34282",
+      "id": "5457:4499",
+      "name": "이벤트인증-이메일-종료 · PC",
+      "pc": true,
+      "kind": 6,
+      "sectionId": "5457:4498",
+      "state": "auth",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34385",
+      "id": "5457:4862",
+      "name": "이벤트인증-BIN-종료 · PC",
+      "pc": true,
+      "kind": 7,
+      "sectionId": "5457:4861",
+      "state": "auth",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34724",
+      "id": "5457:5219",
+      "name": "이벤트상세-판매형-종료 · PC",
+      "pc": true,
+      "kind": 11,
+      "sectionId": "5457:5218",
+      "state": "sale",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34884",
+      "id": "5457:5478",
+      "name": "이벤트상세-제공형-받기완료 · PC",
+      "pc": true,
+      "kind": 12,
+      "sectionId": "5457:5477",
+      "state": "give",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:35051",
+      "id": "5457:5711",
+      "name": "이벤트상세-결합형-종료 · PC",
+      "pc": true,
+      "kind": 14,
+      "sectionId": "5457:5710",
+      "state": "combined",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:36043",
+      "id": "5457:6020",
+      "name": "이벤트상세-룰렛-참여완료 · PC",
+      "pc": true,
+      "kind": 19,
+      "sectionId": "5457:6019",
+      "state": "roulette",
+      "status": "참여 완료",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:36043",
+      "id": "5457:6246",
+      "name": "이벤트상세-룰렛-종료 · PC",
+      "pc": true,
+      "kind": 19,
+      "sectionId": "5457:6245",
+      "state": "roulette",
+      "status": "종료",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:36161",
+      "id": "5457:6464",
+      "name": "이벤트상세-친구초대-종료 · PC",
+      "pc": true,
+      "kind": 20,
+      "sectionId": "5457:6463",
+      "state": "invite",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:36312",
+      "id": "5457:6828",
+      "name": "이벤트상세-출석체크-오늘완료 · PC",
+      "pc": true,
+      "kind": 21,
+      "sectionId": "5457:6827",
+      "state": "attendance",
+      "status": "출석 완료",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:36312",
+      "id": "5457:7416",
+      "name": "이벤트상세-출석체크-목표달성 · PC",
+      "pc": true,
+      "kind": 21,
+      "sectionId": "5457:7415",
+      "state": "attendance",
+      "status": "참여 완료",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:36312",
+      "id": "5457:8004",
+      "name": "이벤트상세-출석체크-종료 · PC",
+      "pc": true,
+      "kind": 21,
+      "sectionId": "5457:8003",
+      "state": "attendance",
+      "status": "종료",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34504",
+      "id": "5457:8592",
+      "name": "룰렛당첨-포인트 · PC",
+      "pc": true,
+      "kind": 8,
+      "sectionId": "5457:8591",
+      "state": "reward",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34504",
+      "id": "5457:8753",
+      "name": "룰렛당첨-쿠폰 · PC",
+      "pc": true,
+      "kind": 8,
+      "sectionId": "5457:8752",
+      "state": "reward",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "sourceId": "5432:34504",
+      "id": "5457:8914",
+      "name": "룰렛당첨-상품 · PC",
+      "pc": true,
+      "kind": 8,
+      "sectionId": "5457:8913",
+      "state": "reward",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:7630",
+      "name": "이벤트알럿-인증실패 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5458:7629",
+      "state": "error",
+      "message": "유효하지 않은 인증 정보입니다. 다시 입력해주세요.",
+      "sourceId": "5432:34014",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:7775",
+      "name": "이벤트알럿-이메일도메인 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5458:7774",
+      "state": "error",
+      "message": "인증이 가능한 이메일이 아닙니다. 이메일 주소를 확인해주세요.",
+      "sourceId": "5432:34014",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:7920",
+      "name": "이벤트알럿-참여불가 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5458:7919",
+      "state": "error",
+      "message": "참여할 수 없는 이벤트입니다",
+      "sourceId": "5432:35392",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:8065",
+      "name": "이벤트알럿-일시중단 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5458:8064",
+      "state": "error",
+      "message": "일시 중단된 이벤트입니다",
+      "sourceId": "5432:35392",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:8210",
+      "name": "이벤트알럿-종료 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5458:8209",
+      "state": "error",
+      "message": "종료된 이벤트입니다",
+      "sourceId": "5432:35392",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:8355",
+      "name": "친구초대알럿-참여기한 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5458:8354",
+      "state": "error",
+      "message": "신규 가입 후 기한 내 회원만 참여할 수 있는 이벤트입니다.",
+      "sourceId": "5432:36157",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:8500",
+      "name": "친구초대알럿-이미참여 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5458:8499",
+      "state": "error",
+      "message": "이미 참여한 이벤트입니다.",
+      "sourceId": "5432:36157",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:8645",
+      "name": "친구초대알럿-코드오류 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5458:8644",
+      "state": "error",
+      "message": "유효하지 않은 초대코드입니다. 다시 입력해주세요.",
+      "sourceId": "5432:36157",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:8790",
+      "name": "친구초대알럿-초대인원초과 · PC",
+      "pc": true,
+      "kind": 10,
+      "sectionId": "5458:8789",
+      "state": "error",
+      "message": "초대 가능 인원을 초과한 초대코드입니다.",
+      "sourceId": "5432:36157",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    },
+    {
+      "id": "5458:8935",
+      "name": "친구초대-링크복사토스트 · PC",
+      "pc": true,
+      "kind": 20,
+      "sectionId": "5458:8934",
+      "state": "toast",
+      "sourceId": "5432:36161",
+      "deletedAt": "2026-11-17",
+      "reason": "사용자 요청: PC버전 일단 삭제"
+    }
+  ],
+  "previousValidation": {
+    "sourceFrames": 44,
+    "resultFrames": 96,
+    "visibleTexts": 1688,
+    "instances": 1378,
+    "missingText": 0,
+    "genericText": 0,
+    "fontIssues": 0,
+    "unlinkedTextStyles": 0,
+    "inputColorIssues": 0,
+    "providedImageAreasPerFrame": 3,
+    "combinedImageAreasPerFrame": 6
+  },
+  "currentScope": "모바일 375px 전용. PC 결과 삭제, PC 화면설계서와 공용 원본 유지."
+}
